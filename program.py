@@ -1,3 +1,3 @@
 print('Hello World!')
 print('updated by akash')
-print('updated by dev2')
+print('updated by dev1')
